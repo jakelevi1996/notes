@@ -576,7 +576,7 @@
         "when": "resourceExtname == '.tex'",
     },
     {
-        "key": "ctrl+b",
+        "key": "ctrl+shift+b",
         "command": "editor.action.insertSnippet",
         "args": {
             "langId": "latex",
