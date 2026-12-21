@@ -22,6 +22,27 @@
 	// 	"description": "Insert test block"
 	// }
 
+	"$...$": {
+		"prefix": ["@$", "equation"],
+		"body": "$${1:${TM_SELECTED_TEXT:\\dots}}$",
+	},
+	"\\begin{align} ... \\end{align}": {
+		"prefix": "begin align",
+		"body": "\\begin{align}\n    ${1:${TM_SELECTED_TEXT:\\dots}}\n\\end{align}",
+	},
+	"\\emph{...}": {
+		"prefix": "@emph",
+		"body": "\\emph{${1:${TM_SELECTED_TEXT:\\dots}}}",
+	},
+	"\\textbf{...}": {
+		"prefix": "@textbf",
+		"body": "\\textbf{${1:${TM_SELECTED_TEXT:\\dots}}}",
+	},
+	"\\underline{...}": {
+		"prefix": "@underline",
+		"body": "\\underline{${1:${TM_SELECTED_TEXT:\\dots}}}",
+	},
+
 	"\\label{eq:<equation label>}": {
 		"prefix": "label equation",
 		"body": "\\label{eq:${1:<equation label>}}",
@@ -48,14 +69,6 @@
 		"body": "\\S\\ref{section:${1:<section label>}}",
 	},
 
-	"$...$": {
-		"prefix": ["@$", "equation"],
-		"body": "$${1:\\dots}$",
-	},
-	"\\begin{align} ... \\end{align}": {
-		"prefix": "begin align",
-		"body": "\\begin{align}\n    ${1:\\dots}\n\\end{align}",
-	},
 	"\\frac{\\partial f}{\\partial x}\\Bigl[ \\Bigr]": {
 		"prefix": "partial derivative fraction",
 		"body": "\\frac{\\partial${1: f}}{\\partial ${2:x}}\\Bigl[ $3 \\Bigr]",

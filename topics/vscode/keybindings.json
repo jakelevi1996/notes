@@ -548,4 +548,49 @@
         "key": "insert",
         "command": "-editor.action.toggleOvertypeInsertMode"
     },
+    {
+        "key": "ctrl+e",
+        "command": "editor.action.insertSnippet",
+        "args": {
+            "langId": "latex",
+            "name": "$...$",
+        },
+        "when": "resourceExtname == '.tex'",
+    },
+    {
+        "key": "ctrl+shift+e",
+        "command": "editor.action.insertSnippet",
+        "args": {
+            "langId": "latex",
+            "name": "\\begin{align} ... \\end{align}",
+        },
+        "when": "resourceExtname == '.tex'",
+    },
+    {
+        "key": "ctrl+i",
+        "command": "editor.action.insertSnippet",
+        "args": {
+            "langId": "latex",
+            "name": "\\emph{...}",
+        },
+        "when": "resourceExtname == '.tex'",
+    },
+    {
+        "key": "ctrl+b",
+        "command": "editor.action.insertSnippet",
+        "args": {
+            "langId": "latex",
+            "name": "\\textbf{...}",
+        },
+        "when": "resourceExtname == '.tex'",
+    },
+    {
+        "key": "ctrl+u",
+        "command": "editor.action.insertSnippet",
+        "args": {
+            "langId": "latex",
+            "name": "\\underline{...}",
+        },
+        "when": "resourceExtname == '.tex'",
+    },
 ]
