@@ -23,11 +23,11 @@
 	// }
 
 	"$...$": {
-		"prefix": ["@$", "equation"],
+		"prefix": ["@equation"],
 		"body": "$${1:${TM_SELECTED_TEXT:\\dots}}$",
 	},
 	"\\begin{align} ... \\end{align}": {
-		"prefix": "begin align",
+		"prefix": "@align",
 		"body": "\\begin{align}\n    ${1:${TM_SELECTED_TEXT:\\dots}}\n\\end{align}",
 	},
 	"\\emph{...}": {
@@ -41,6 +41,11 @@
 	"\\underline{...}": {
 		"prefix": "@underline",
 		"body": "\\underline{${1:${TM_SELECTED_TEXT:\\dots}}}",
+	},
+
+	"\\begin{figure} ... \\end{figure}": {
+		"prefix": "figure",
+		"body": "\\begin{figure}\n    \\centering\n    \\includegraphics[width=${1:0.6}\\textwidth]{${2:example-image-duck}}\n    \\caption{${3:Example figure}}\n    \\label{${4:fig:example}}\n\\end{figure}\n"
 	},
 
 	"\\label{eq:<equation label>}": {
