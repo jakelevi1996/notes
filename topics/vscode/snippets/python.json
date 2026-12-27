@@ -125,6 +125,10 @@
 		],
 		"description": "mp = plotting MultiPlot(...) ...",
 	},
+	"B, R, G, P, C, O = plotting.ColourPicker.contrast()": {
+		"prefix": "B, R, G, P, C, O = plotting.ColourPicker.contrast()",
+		"body": "B, R, G, P, C, O = plotting.ColourPicker.contrast()",
+	},
 	"with util Timer(...) ...": {
 		"prefix": "with util Timer(...) ...",
 		"body": [
