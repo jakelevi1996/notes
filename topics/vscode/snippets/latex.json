@@ -24,23 +24,23 @@
 
 	"$...$": {
 		"prefix": ["@equation"],
-		"body": "$${1:${TM_SELECTED_TEXT:\\dots}}$",
+		"body": "$${1:${TM_SELECTED_TEXT:...}}$",
 	},
 	"\\begin{align} ... \\end{align}": {
 		"prefix": "@align",
-		"body": "\\begin{align}\n    ${1:${TM_SELECTED_TEXT:\\dots}}\n\\end{align}",
+		"body": "\\begin{align}\n    ${1:${TM_SELECTED_TEXT:...}}\n\\end{align}",
 	},
 	"\\emph{...}": {
 		"prefix": "@emph",
-		"body": "\\emph{${1:${TM_SELECTED_TEXT:\\dots}}}",
+		"body": "\\emph{${1:${TM_SELECTED_TEXT:...}}}",
 	},
 	"\\textbf{...}": {
 		"prefix": "@textbf",
-		"body": "\\textbf{${1:${TM_SELECTED_TEXT:\\dots}}}",
+		"body": "\\textbf{${1:${TM_SELECTED_TEXT:...}}}",
 	},
 	"\\underline{...}": {
 		"prefix": "@underline",
-		"body": "\\underline{${1:${TM_SELECTED_TEXT:\\dots}}}",
+		"body": "\\underline{${1:${TM_SELECTED_TEXT:...}}}",
 	},
 
 	"\\begin{figure} ... \\end{figure}": {
@@ -76,11 +76,11 @@
 
 	"\\mathbb{...}": {
 		"prefix": "mathbb",
-		"body": "\\mathbb{${1:${TM_SELECTED_TEXT:\\dots}}}",
+		"body": "\\mathbb{${1:${TM_SELECTED_TEXT:...}}}",
 	},
 	"\\mathcal{...}": {
 		"prefix": "mathcal",
-		"body": "\\mathcal{${1:${TM_SELECTED_TEXT:\\dots}}}",
+		"body": "\\mathcal{${1:${TM_SELECTED_TEXT:...}}}",
 	},
 	"\\frac{\\partial f}{\\partial x}\\Bigl[ \\Bigr]": {
 		"prefix": "partial derivative fraction",
