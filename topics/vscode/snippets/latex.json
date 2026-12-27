@@ -69,6 +69,14 @@
 		"body": "\\S\\ref{section:${1:<section label>}}",
 	},
 
+	"\\mathbb{...}": {
+		"prefix": "mathbb",
+		"body": "\\mathbb{${1:${TM_SELECTED_TEXT:\\dots}}}",
+	},
+	"\\mathcal{...}": {
+		"prefix": "mathcal",
+		"body": "\\mathcal{${1:${TM_SELECTED_TEXT:\\dots}}}",
+	},
 	"\\frac{\\partial f}{\\partial x}\\Bigl[ \\Bigr]": {
 		"prefix": "partial derivative fraction",
 		"body": "\\frac{\\partial${1: f}}{\\partial ${2:x}}\\Bigl[ $3 \\Bigr]",
