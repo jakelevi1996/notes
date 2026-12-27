@@ -118,4 +118,8 @@
 		"prefix": "nonumber newline",
 		"body": "\\nonumber \\\\\\\n&\\quad ",
 	},
+	"\\boxed{...}": {
+		"prefix": "boxed",
+		"body": "\\setlength{\\fboxsep}{2em}\n\\boxed{\n    \\setlength{\\baselineskip}{3em}\n    \\begin{aligned}\n        ${1:...}\n    \\end{aligned}\n}",
+	},
 }
