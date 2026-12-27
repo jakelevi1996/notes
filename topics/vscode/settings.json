@@ -168,4 +168,6 @@
     "security.workspace.trust.untrustedFiles": "open",
     "terminal.integrated.gpuAcceleration": "off",
     "chat.disableAIFeatures": true,
+    "editor.acceptSuggestionOnEnter": "off",
+    "editor.suggest.snippetsPreventQuickSuggestions": true,
 }
