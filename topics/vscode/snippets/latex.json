@@ -23,7 +23,7 @@
 	// }
 
 	"$...$": {
-		"prefix": ["@equation"],
+		"prefix": "@equation",
 		"body": "$${1:${TM_SELECTED_TEXT:...}}$",
 	},
 	"\\begin{align} ... \\end{align}": {
@@ -41,6 +41,18 @@
 	"\\underline{...}": {
 		"prefix": "@underline",
 		"body": "\\underline{${1:${TM_SELECTED_TEXT:...}}}",
+	},
+	"space": {
+		"prefix": "@space",
+		"body": "${1|\\\\\\,,\\;,\\quad,\\qquad|}",
+	},
+	"resize bracket pair": {
+		"prefix": "@resizebrackets",
+		"body": "${1| ,\\\\left,\\\\bigl,\\\\Bigl,\\\\biggl,\\\\Biggl|}${TM_SELECTED_TEXT/^(?:\\\\(?:left|[bB]igg?l))?(\\\\?[(\\[{][\\s\\S]*?)(?:\\\\(?:right|[bB]igg?r))?(\\\\?[)\\]}])$/$1/}${1/(left)$|(l)$|^ $/${1:+right}${2:+r}/}${TM_SELECTED_TEXT/^(?:\\\\(?:left|[bB]igg?l))?(\\\\?[(\\[{][\\s\\S]*?)(?:\\\\(?:right|[bB]igg?r))?(\\\\?[)\\]}])$/$2/}$0",
+	},
+	"add bracket spacing": {
+		"prefix": "@addbracketspacing",
+		"body": "${TM_SELECTED_TEXT/^((?:\\\\(?:left|[bB]igg?l))?\\\\?[(\\[{])([\\s\\S]*?)((?:\\\\(?:right|[bB]igg?r))?\\\\?[)\\]}])$/$1\\\\,$2\\\\,$3/}$0",
 	},
 
 	"\\begin{figure} ... \\end{figure}": {
@@ -89,14 +101,6 @@
 	"\\text{...}": {
 		"prefix": "text",
 		"body": "\\text{${1:${TM_SELECTED_TEXT:...}}}",
-	},
-	"resize bracket pair": {
-		"prefix": "resizebrackets",
-		"body": "${1| ,\\\\left,\\\\bigl,\\\\Bigl,\\\\biggl,\\\\Biggl|}${TM_SELECTED_TEXT/^(?:\\\\(?:left|[bB]igg?l))?(\\\\?[(\\[{][\\s\\S]*?)(?:\\\\(?:right|[bB]igg?r))?(\\\\?[)\\]}])$/$1/}${1/(left)$|(l)$|^ $/${1:+right}${2:+r}/}${TM_SELECTED_TEXT/^(?:\\\\(?:left|[bB]igg?l))?(\\\\?[(\\[{][\\s\\S]*?)(?:\\\\(?:right|[bB]igg?r))?(\\\\?[)\\]}])$/$2/}$0",
-	},
-	"add bracket spacing": {
-		"prefix": "addbracketspacing",
-		"body": "${TM_SELECTED_TEXT/^((?:\\\\(?:left|[bB]igg?l))?\\\\?[(\\[{])([\\s\\S]*?)((?:\\\\(?:right|[bB]igg?r))?\\\\?[)\\]}])$/$1\\\\,$2\\\\,$3/}$0",
 	},
 	"\\frac{\\partial f}{\\partial x}\\Bigl[ \\Bigr]": {
 		"prefix": "partial derivative fraction",

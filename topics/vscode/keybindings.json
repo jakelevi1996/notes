@@ -594,6 +594,15 @@
         "when": "resourceExtname == '.tex'",
     },
     {
+        "key": "alt+space",
+        "command": "editor.action.insertSnippet",
+        "args": {
+            "langId": "latex",
+            "name": "space",
+        },
+        "when": "resourceExtname == '.tex'",
+    },
+    {
         "key": "alt+9",
         "command": "runCommands",
         "args": {
