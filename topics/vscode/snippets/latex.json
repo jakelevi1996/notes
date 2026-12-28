@@ -86,6 +86,10 @@
 		"prefix": "mathcal",
 		"body": "\\mathcal{${1:${TM_SELECTED_TEXT:...}}}",
 	},
+	"\\text{...}": {
+		"prefix": "text",
+		"body": "\\text{${1:${TM_SELECTED_TEXT:...}}}",
+	},
 	"\\frac{\\partial f}{\\partial x}\\Bigl[ \\Bigr]": {
 		"prefix": "partial derivative fraction",
 		"body": "\\frac{\\partial${1: f}}{\\partial ${2:x}}\\Bigl[ $3 \\Bigr]",
