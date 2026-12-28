@@ -47,6 +47,10 @@
 		"prefix": "figure",
 		"body": "\\begin{figure}\n    \\centering\n    \\includegraphics[width=${1:0.6}\\textwidth]{${2:example-image-duck}}\n    \\caption{${3:Example figure}}\n    \\label{${4:fig:example}}\n\\end{figure}\n"
 	},
+	"\\section{...} \\label{section:...}": {
+		"prefix": "section",
+		"body": "\\\\${1|section,subsection,subsubsection,subsubsubsection|}{${2:<section name>}}\n\\label{$1:$2}",
+	},
 
 	"\\label{eq:<equation label>}": {
 		"prefix": "label equation",
