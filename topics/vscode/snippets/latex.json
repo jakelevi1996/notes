@@ -96,7 +96,7 @@
 	},
 	"resize bracket pair": {
 		"prefix": "resizebrackets",
-		"body": "${1|\\\\left,\\\\bigl,\\\\Bigl,\\\\biggl,\\\\Biggl|}${TM_SELECTED_TEXT/^\\\\(?:left|[bB]igg?l)([\\s\\S]*)\\\\(?:right|[bB]igg?r)([\\s\\S]*)$/$1/}${1/(left)$|(l)$/${1:+right}${2:+r}/}${TM_SELECTED_TEXT/^\\\\(?:left|[bB]igg?l)([\\s\\S]*)\\\\(?:right|[bB]igg?r)([\\s\\S]*)$/$2/}$0",
+		"body": "${1| ,\\\\left,\\\\bigl,\\\\Bigl,\\\\biggl,\\\\Biggl|}${TM_SELECTED_TEXT/^(?:\\\\(?:left|[bB]igg?l))?(\\\\?[(\\[{][\\s\\S]*?)(?:\\\\(?:right|[bB]igg?r))?(\\\\?[)\\]}])$/$1/}${1/(left)$|(l)$|^ $/${1:+right}${2:+r}/}${TM_SELECTED_TEXT/^(?:\\\\(?:left|[bB]igg?l))?(\\\\?[(\\[{][\\s\\S]*?)(?:\\\\(?:right|[bB]igg?r))?(\\\\?[)\\]}])$/$2/}$0",
 	},
 	"\\frac{\\partial f}{\\partial x}\\Bigl[ \\Bigr]": {
 		"prefix": "partial derivative fraction",
