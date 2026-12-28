@@ -602,4 +602,21 @@
         },
         "when": "resourceExtname == '.tex'",
     },
+    {
+        "key": "shift+alt+9",
+        "command": "runCommands",
+        "args": {
+            "commands": [
+                "editor.action.selectToBracket",
+                {
+                    "command": "editor.action.insertSnippet",
+                    "args": {
+                        "langId": "latex",
+                        "name": "resize bracket pair",
+                    },
+                },
+            ],
+        },
+        "when": "resourceExtname == '.tex'",
+    },
 ]
