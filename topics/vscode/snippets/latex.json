@@ -92,7 +92,7 @@
 	},
 	"(...)": {
 		"prefix": "brackets",
-    	"body": "${1|\\\\left,\\\\bigl,\\\\Bigl,\\\\biggl,\\\\Biggl|}${2|(,[,\\\\{|}${3:${TM_SELECTED_TEXT:...}}${1/(left)$|(l)$/${1:+right}${2:+r}/}${2/(\\()|(\\[)|(\\{)/${1:+)}${2:+]}${3:+\\}}/}$0",
+    	"body": "${1|\\\\left,\\\\bigl,\\\\Bigl,\\\\biggl,\\\\Biggl|}${2|(,[,\\\\{|}${3| , \\\\\\, , \\\\; |}${4:${TM_SELECTED_TEXT:...}}$3${1/(left)$|(l)$/${1:+right}${2:+r}/}${2/(\\()|(\\[)|(\\{)/${1:+)}${2:+]}${3:+\\}}/}$0",
 	},
 	"\\frac{\\partial f}{\\partial x}\\Bigl[ \\Bigr]": {
 		"prefix": "partial derivative fraction",
