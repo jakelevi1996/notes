@@ -595,15 +595,6 @@
     },
     {
         "key": "alt+9",
-        "command": "editor.action.insertSnippet",
-        "args": {
-            "langId": "latex",
-            "name": "(...)",
-        },
-        "when": "resourceExtname == '.tex'",
-    },
-    {
-        "key": "shift+alt+9",
         "command": "runCommands",
         "args": {
             "commands": [
@@ -613,6 +604,23 @@
                     "args": {
                         "langId": "latex",
                         "name": "resize bracket pair",
+                    },
+                },
+            ],
+        },
+        "when": "resourceExtname == '.tex'",
+    },
+    {
+        "key": "alt+0",
+        "command": "runCommands",
+        "args": {
+            "commands": [
+                "editor.action.selectToBracket",
+                {
+                    "command": "editor.action.insertSnippet",
+                    "args": {
+                        "langId": "latex",
+                        "name": "add bracket spacing",
                     },
                 },
             ],

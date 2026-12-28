@@ -90,13 +90,13 @@
 		"prefix": "text",
 		"body": "\\text{${1:${TM_SELECTED_TEXT:...}}}",
 	},
-	"(...)": {
-		"prefix": "brackets",
-	    "body": "${1| ,\\\\left,\\\\bigl,\\\\Bigl,\\\\biggl,\\\\Biggl|}${2|(,[,\\\\{|}${3| , \\\\\\, , \\\\; |}${4:${TM_SELECTED_TEXT:...}}$3${1/(left)$|(l)$|^ $/${1:+right}${2:+r}/}${2/(\\()|(\\[)|(\\{)/${1:+)}${2:+]}${3:+\\}}/}$0",
-	},
 	"resize bracket pair": {
 		"prefix": "resizebrackets",
 		"body": "${1| ,\\\\left,\\\\bigl,\\\\Bigl,\\\\biggl,\\\\Biggl|}${TM_SELECTED_TEXT/^(?:\\\\(?:left|[bB]igg?l))?(\\\\?[(\\[{][\\s\\S]*?)(?:\\\\(?:right|[bB]igg?r))?(\\\\?[)\\]}])$/$1/}${1/(left)$|(l)$|^ $/${1:+right}${2:+r}/}${TM_SELECTED_TEXT/^(?:\\\\(?:left|[bB]igg?l))?(\\\\?[(\\[{][\\s\\S]*?)(?:\\\\(?:right|[bB]igg?r))?(\\\\?[)\\]}])$/$2/}$0",
+	},
+	"add bracket spacing": {
+		"prefix": "addbracketspacing",
+		"body": "${TM_SELECTED_TEXT/^((?:\\\\(?:left|[bB]igg?l))?\\\\?[(\\[{])([\\s\\S]*?)((?:\\\\(?:right|[bB]igg?r))?\\\\?[)\\]}])$/$1\\\\,$2\\\\,$3/}$0",
 	},
 	"\\frac{\\partial f}{\\partial x}\\Bigl[ \\Bigr]": {
 		"prefix": "partial derivative fraction",
