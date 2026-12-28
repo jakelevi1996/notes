@@ -168,5 +168,5 @@
     "security.workspace.trust.untrustedFiles": "open",
     "terminal.integrated.gpuAcceleration": "off",
     "chat.disableAIFeatures": true,
-    "editor.suggest.selectionMode": "never",
+    "editor.suggest.snippetsPreventQuickSuggestions": true,
 }
