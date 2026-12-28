@@ -122,9 +122,9 @@
 		"prefix": "reals",
 		"body": "\\mathbb{R}${1:^D}",
 	},
-	"\\sum_i\\Bigl[  \\Bigr]": {
+	"\\sum_{i}": {
 		"prefix": "sum",
-		"body": "\\sum_${1:i}\\Bigl[ $2 \\Bigr]",
+		"body": "\\sum_{${1:i}}",
 	},
 	"\\nonumber \\\\\n&\\quad ": {
 		"prefix": "nonumber newline",
