@@ -636,4 +636,8 @@
         },
         "when": "resourceExtname == '.tex'",
     },
+    {
+        "key": "alt+\\",
+        "command": "workbench.action.copyEditorToNewWindow",
+    },
 ]
