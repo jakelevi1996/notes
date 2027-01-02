@@ -54,6 +54,14 @@
 		"prefix": "@addbracketspacing",
 		"body": "${TM_SELECTED_TEXT/^((?:\\\\(?:left|[bB]igg?l))?(?:\\\\?[(\\[{]|\\\\[vV]ert))([\\s\\S]*?)((?:\\\\(?:right|[bB]igg?r))?(?:\\\\?[)\\]}]|\\\\[vV]ert))$/$1\\\\,$2\\\\,$3/}$0",
 	},
+	"\\left\\vert ... \\right\\vert": {
+		"prefix": "vert",
+		"body": "\\left\\vert ${1:${TM_SELECTED_TEXT:...}} \\right\\vert",
+	},
+	"\\left\\Vert ... \\right\\Vert": {
+		"prefix": "Vert",
+		"body": "\\left\\Vert ${1:${TM_SELECTED_TEXT:...}} \\right\\Vert",
+	},
 
 	"\\begin{figure} ... \\end{figure}": {
 		"prefix": "insert figure",
