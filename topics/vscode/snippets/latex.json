@@ -48,11 +48,11 @@
 	},
 	"resize bracket pair": {
 		"prefix": "@resizebrackets",
-		"body": "${1| ,\\\\left,\\\\bigl,\\\\Bigl,\\\\biggl,\\\\Biggl|}${TM_SELECTED_TEXT/^(?:\\\\(?:left|[bB]igg?l))?(\\\\?[(\\[{][\\s\\S]*?)(?:\\\\(?:right|[bB]igg?r))?(\\\\?[)\\]}])$/$1/}${1/(left)$|(l)$|^ $/${1:+right}${2:+r}/}${TM_SELECTED_TEXT/^(?:\\\\(?:left|[bB]igg?l))?(\\\\?[(\\[{][\\s\\S]*?)(?:\\\\(?:right|[bB]igg?r))?(\\\\?[)\\]}])$/$2/}$0",
+		"body": "${1| ,\\\\left,\\\\bigl,\\\\Bigl,\\\\biggl,\\\\Biggl|}${TM_SELECTED_TEXT/^(?:\\\\(?:left|[bB]igg?l))?((?:\\\\?[(\\[{]|\\\\[vV]ert)[\\s\\S]*?)(?:\\\\(?:right|[bB]igg?r))?(\\\\?[)\\]}]|\\\\[vV]ert)$/$1/}${1/(left)$|(l)$|^ $/${1:+right}${2:+r}/}${TM_SELECTED_TEXT/^(?:\\\\(?:left|[bB]igg?l))?((?:\\\\?[(\\[{]|\\\\[vV]ert)[\\s\\S]*?)(?:\\\\(?:right|[bB]igg?r))?(\\\\?[)\\]}]|\\\\[vV]ert)$/$2/}$0",
 	},
 	"add bracket spacing": {
 		"prefix": "@addbracketspacing",
-		"body": "${TM_SELECTED_TEXT/^((?:\\\\(?:left|[bB]igg?l))?\\\\?[(\\[{])([\\s\\S]*?)((?:\\\\(?:right|[bB]igg?r))?\\\\?[)\\]}])$/$1\\\\,$2\\\\,$3/}$0",
+		"body": "${TM_SELECTED_TEXT/^((?:\\\\(?:left|[bB]igg?l))?(?:\\\\?[(\\[{]|\\\\[vV]ert))([\\s\\S]*?)((?:\\\\(?:right|[bB]igg?r))?(?:\\\\?[)\\]}]|\\\\[vV]ert))$/$1\\\\,$2\\\\,$3/}$0",
 	},
 
 	"\\begin{figure} ... \\end{figure}": {
